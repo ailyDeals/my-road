@@ -1,0 +1,6 @@
+{
+  "name": "রাস্তা আমার — Rasta Amar",
+  "description": "বাংলাদেশের ৮ জেলার রাস্তায় ব্যাটারি অটো রিকশা চালানোর মজার 3D এন্ডলেস গেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
